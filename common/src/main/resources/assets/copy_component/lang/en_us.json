@@ -1,0 +1,5 @@
+{
+  "copy_component.key.name": "Copy NBT Components",
+  "copy_component.toast.success.message": "§e§l[Debug]:§r %s components have been copied to your clipboard.",
+  "copy_component.toast.fail.message": "§e§l[Debug]:§r Failed to copy! Please check the logs to see full error message."
+}
